@@ -5,3 +5,5 @@ pydantic
 python-dotenv
 google-generativeai
 requests
+psycopg2-binary
+alembic
